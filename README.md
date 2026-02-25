@@ -59,8 +59,13 @@ Here are some of the exercises and projects I have completed:
 **Description:** This project aims to realize a high-level conceptual framework in code form. It begins with formulating clear and simple definitions of abstract ethical concepts, distills these ideas into a mathematical formula, and then translates that formula into working Java code.
 **Languages/Technologies Used:** Java
 
+### Task Tracker (ASP.NET Core and JSON Storage)
+**Description:** This project is a lightweight, full-stack Task Management application built with ASP.NET Core. It demonstrates the implementation of a RESTful API using the Controller-based pattern, asynchronous JavaScript for frontend-backend communication, and persistent data storage using JSON. It is designed to showcase clean API design and the ability to bridge a modern web interface with a .NET backend.
+**Languages/Technologies Used:** C#/.NET, ASP.NET, JavaScript, HTML, CSS
+
+
 ---
 
 Thank you for visiting my portfolio!
 
-**Last Updated: November 06, 2025**
+**Last Updated: February 25, 2026**
