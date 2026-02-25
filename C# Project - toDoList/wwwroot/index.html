@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Tracker</title>
+    <style>
+        body { display: flex; justify-content: center; align-items: center; min-height: 100vh; background: #121212; color: white; font-family: sans-serif; }
+        .container { background: #1e1e1e; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); width: 400px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        th, td { padding: 8px; text-align: left; border-bottom: 1px solid #333; }
+        .inputs { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+        input { padding: 8px; border-radius: 4px; border: none; }
+        button { cursor: pointer; background: #007acc; color: white; border: none; padding: 8px; border-radius: 4px; }
+        .del-btn { background: #cc2222; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>Todo List</h3>
+        <div class="inputs">
+            <input type="text" id="title" placeholder="Task Title">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+        <table id="taskTable">
+            <thead>
+                <tr>
+                    <th>Done</th>
+                    <th>Task</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="taskList"></tbody>
+        </table>
+    </div>
+
+    <script>
+        const API_URL = '/api/tasks';
+
+        async function loadTasks() {
+            const res = await fetch(API_URL);
+            const tasks = await res.json();
+            const list = document.getElementById('taskList');
+            list.innerHTML = tasks.map(t => `
+                <tr>
+                    <td><input type="checkbox" ${t.isDone ? 'checked' : ''} onchange="toggleTask(${t.id})"></td>
+                    <td>${t.title}</td>
+                    <td><button class="del-btn" onclick="deleteTask(${t.id})">Delete</button></td>
+                </tr>
+            `).join('');
+        }
+
+        async function addTask() {
+            const title = document.getElementById('title').value;
+            await fetch(API_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ title: title, isDone: false })
+            });
+            document.getElementById('title').value = '';
+            loadTasks();
+        }
+
+        async function deleteTask(id) {
+            await fetch(`${API_URL}/${id}`, { method: 'DELETE' });
+            loadTasks();
+        }
+
+        // We will need to write the C# code for this next!
+        async function toggleTask(id) {
+            await fetch(`${API_URL}/${id}`, { method: 'PUT' });
+            loadTasks();
+        }
+
+        loadTasks();
+    </script>
+</body>
+</html>

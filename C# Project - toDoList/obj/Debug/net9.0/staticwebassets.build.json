@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "Hash": "vLJr557MLd/vGxEIbwOlKf3Q1Wc8CNfM1VguIZHXtkA=",
+  "Source": "toDoList",
+  "BasePath": "_content/toDoList",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "toDoList/wwwroot",
+      "Source": "toDoList",
+      "ContentRoot": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/wwwroot/",
+      "BasePath": "_content/toDoList",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/obj/Debug/net9.0/compressed/zafqqt0kam-oj56gxbkcf.gz",
+      "SourceId": "toDoList",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/toDoList",
+      "RelativePath": "index#[.{fingerprint=oj56gxbkcf}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/wwwroot/index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "iazfcitpl6",
+      "Integrity": "aoT0CZ/gz/El7zqn+DI8ifEaGWORfcKcX70O9QhXJpQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/wwwroot/index.html"
+    },
+    {
+      "Identity": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/wwwroot/index.html",
+      "SourceId": "toDoList",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/wwwroot/",
+      "BasePath": "_content/toDoList",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "oj56gxbkcf",
+      "Integrity": "lEVY28zBpDVi3lwY86ZPm/1XN8z6IwPIYUBrAwUjzag=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.html",
+      "AssetFile": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/obj/Debug/net9.0/compressed/zafqqt0kam-oj56gxbkcf.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000920810313"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1085"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aoT0CZ/gz/El7zqn+DI8ifEaGWORfcKcX70O9QhXJpQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Feb 2026 09:33:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lEVY28zBpDVi3lwY86ZPm/1XN8z6IwPIYUBrAwUjzag=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lEVY28zBpDVi3lwY86ZPm/1XN8z6IwPIYUBrAwUjzag="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2807"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lEVY28zBpDVi3lwY86ZPm/1XN8z6IwPIYUBrAwUjzag=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Feb 2026 09:33:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lEVY28zBpDVi3lwY86ZPm/1XN8z6IwPIYUBrAwUjzag="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/obj/Debug/net9.0/compressed/zafqqt0kam-oj56gxbkcf.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1085"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aoT0CZ/gz/El7zqn+DI8ifEaGWORfcKcX70O9QhXJpQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Feb 2026 09:33:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aoT0CZ/gz/El7zqn+DI8ifEaGWORfcKcX70O9QhXJpQ="
+        }
+      ]
+    },
+    {
+      "Route": "index.oj56gxbkcf.html",
+      "AssetFile": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/obj/Debug/net9.0/compressed/zafqqt0kam-oj56gxbkcf.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000920810313"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1085"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aoT0CZ/gz/El7zqn+DI8ifEaGWORfcKcX70O9QhXJpQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Feb 2026 09:33:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lEVY28zBpDVi3lwY86ZPm/1XN8z6IwPIYUBrAwUjzag=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oj56gxbkcf"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lEVY28zBpDVi3lwY86ZPm/1XN8z6IwPIYUBrAwUjzag="
+        }
+      ]
+    },
+    {
+      "Route": "index.oj56gxbkcf.html",
+      "AssetFile": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2807"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lEVY28zBpDVi3lwY86ZPm/1XN8z6IwPIYUBrAwUjzag=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Feb 2026 09:33:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oj56gxbkcf"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lEVY28zBpDVi3lwY86ZPm/1XN8z6IwPIYUBrAwUjzag="
+        }
+      ]
+    },
+    {
+      "Route": "index.oj56gxbkcf.html.gz",
+      "AssetFile": "/home/deck/Desktop/d-stuff/Projects/toDoList/toDoList/obj/Debug/net9.0/compressed/zafqqt0kam-oj56gxbkcf.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1085"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aoT0CZ/gz/El7zqn+DI8ifEaGWORfcKcX70O9QhXJpQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Feb 2026 09:33:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "oj56gxbkcf"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aoT0CZ/gz/El7zqn+DI8ifEaGWORfcKcX70O9QhXJpQ="
+        }
+      ]
+    }
+  ]
+}
