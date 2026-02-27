@@ -55,11 +55,11 @@ Here are some of the exercises and projects I have completed:
 **Description:** A lightweight PHP-based project that implements user registration and login functionality with an SQLite database. It demonstrates secure password handling, JSON API responses, table auto-creation, and case-insensitive duplicate checks for usernames and emails. The repository also includes a preconfigured `db.db` with demo credentials to test login immediately.  
 **Languages/Technologies Used:** PHP, SQLite, HTML, CSS, JavaScript  
 
-### Realizing High-Level Concepts through Implementation (Java Project - Realizing High-Level Concepts through Implementation)
+### Realizing High-Level Concepts through Implementation (Folder: Java Project - Realizing High-Level Concepts through Implementation)
 **Description:** This project aims to realize a high-level conceptual framework in code form. It begins with formulating clear and simple definitions of abstract ethical concepts, distills these ideas into a mathematical formula, and then translates that formula into working Java code.
 **Languages/Technologies Used:** Java
 
-### Task Tracker (ASP.NET Core and JSON Storage)
+### Task Tracker (Folder: C# - toDoList)
 **Description:** This project is a lightweight, full-stack Task Management application built with ASP.NET Core. It demonstrates the implementation of a RESTful API using the Controller-based pattern, asynchronous JavaScript for frontend-backend communication, and persistent data storage using JSON. It is designed to showcase clean API design and the ability to bridge a modern web interface with a .NET backend.
 **Languages/Technologies Used:** C#/.NET, ASP.NET, JavaScript, HTML, CSS
 
@@ -68,4 +68,4 @@ Here are some of the exercises and projects I have completed:
 
 Thank you for visiting my portfolio!
 
-**Last Updated: February 25, 2026**
+**Last Updated: February 27, 2026**
